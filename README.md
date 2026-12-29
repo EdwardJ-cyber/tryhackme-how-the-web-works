@@ -1,5 +1,5 @@
 Notes and cheat sheet covering DNS, HTTP requests/status codes, browser DevTools inspection, and the web request lifecycle from TryHackMe's Pre-Security path.
-# 🌐 How the Web Works — HTTP, DNS & Web Request Lifecycle Notes
+# How the Web Works — HTTP, DNS & Web Request Lifecycle Notes
 
 > **Path:** [TryHackMe Pre-Security](https://tryhackme.com)  
 > **Modules Covered:** DNS in Detail, HTTP in Detail, How Websites Work, & Putting It All Together  
@@ -7,12 +7,12 @@ Notes and cheat sheet covering DNS, HTTP requests/status codes, browser DevTools
 
 ---
 
-## 📌 Overview
+## Overview
 Understanding how web applications communicate under the hood is critical for identifying vulnerabilities (like insecure parameters, exposed source code, or weak authentication) and analyzing suspicious web traffic. This repository documents the core web mechanics and browser inspection techniques I practiced in the **How the Web Works** module.
 
 ---
 
-## 🔄 End-to-End Web Request Lifecycle ("Putting It All Together")
+## End-to-End Web Request Lifecycle ("Putting It All Together")
 
 When a user enters a URL into a browser, several infrastructure layers process the request before a page loads:
 
@@ -23,7 +23,7 @@ When a user enters a URL into a browser, several infrastructure layers process t
 
 ---
 
-## 📡 HTTP in Detail
+## HTTP in Detail
 
 ### Common HTTP Methods
 
@@ -43,7 +43,7 @@ When a user enters a URL into a browser, several infrastructure layers process t
 
 ---
 
-## 🔍 Practical Skills & Browser DevTools (`F12`)
+## Practical Skills & Browser DevTools (`F12`)
 
 During the hands-on labs, I practiced inspecting and interacting with web components directly through browser Developer Tools:
 
@@ -53,7 +53,7 @@ During the hands-on labs, I practiced inspecting and interacting with web compon
 
 ---
 
-## 💡 My Key Takeaways
+## My Key Takeaways
 1. **Never trust client-side controls:** Anything rendered in HTML or JavaScript can be viewed or altered by the user via DevTools—input validation and authorization must happen on the backend.
 2. **Headers reveal valuable context:** HTTP response headers often expose web server software versions, caching policies, and session cookie flags (`HttpOnly`, `Secure`).
 3. **Status codes guide enumeration:** Recognizing the difference between a `404` (doesn't exist) and a `403` (exists, access denied) is foundational for web reconnaissance.
