@@ -57,5 +57,3 @@ During the hands-on labs, I practiced inspecting and interacting with web compon
 1. **Never trust client-side controls:** Anything rendered in HTML or JavaScript can be viewed or altered by the user via DevTools—input validation and authorization must happen on the backend.
 2. **Headers reveal valuable context:** HTTP response headers often expose web server software versions, caching policies, and session cookie flags (`HttpOnly`, `Secure`).
 3. **Status codes guide enumeration:** Recognizing the difference between a `404` (doesn't exist) and a `403` (exists, access denied) is foundational for web reconnaissance.
-*Screenshots from my TryHackMe web inspection labs (room flags redacted to follow platform rules).*
-
